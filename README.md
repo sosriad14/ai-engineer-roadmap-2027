@@ -30,8 +30,16 @@ I'm Md Riad, a CSE student at Sonargaon University and website developer. For th
 - Committed to 2 hours daily, no zero days
 - Next: start Phase 1 — Python + GitHub
 
+## Day 2 Notes — 28 December 2026
+
+- Started Phase 1 — Python + GitHub
+- Studied Python basics and practiced writing and running small examples
+- Focused on building a strong foundation before moving to more advanced topics
+- Next: keep practicing Python basics and document progress daily
+
 ## Progress Log
 
 | Day | Focus | Notes |
 | --- | --- | --- |
 | Day 1 | Roadmap setup | Created the plan, 8 phases defined, building in public begins |
+| Day 2 | Python basics | Started Phase 1, studied Python basics and practiced small examples |
